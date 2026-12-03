@@ -1,90 +1,54 @@
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:6366f1,100:14b8a6&height=6" width="100%" alt="" />
+
+<br />
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=header" width="100%"/>
 
 # Amit Verma
-**Final Year B.Tech | Computer Science**
-*Full-Stack Developer · MERN Stack · AI Integration*
 
-[![Email](https://img.shields.io/badge/Gmail-amitvns159@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amitvns159@gmail.com)
+**AI Native Software Engineer**
+
+AI systems &nbsp; / &nbsp; Backend engineering &nbsp; / &nbsp; Full-stack development
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-amitvermaio-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amitvermaio/)
+[![Email](https://img.shields.io/badge/Gmail-amitvns159%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amitvns159@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-amitvermaio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/amitvermaio)
 
 </div>
 
----
+<br />
 
-## About Me
+### A little about me
 
-I'm a final year Computer Science student who builds full-stack applications — and cares deeply about *how* they're built. My core stack is MERN. I focus on writing code that's scalable, maintainable, and thoughtfully architected.
+I work at the intersection of AI and software engineering, with a foundation in the MERN stack. My current work centers on **LangChain, LangGraph, MCP, guardrails, and integrating AI into applications**.
 
-I work across the full stack: designing RESTful APIs, modeling databases, building backend services, and crafting responsive frontends. I'm also exploring system design and integrating AI into real-world applications.
+I care about clean architecture, maintainable code, and understanding how the whole system fits together.
 
-```
-Current Focus:  Backend Architecture · System Design · AI-Powered Applications
-Stack:          MERN · PostgreSQL · Redis · Docker
-Open to:        Internships · Full-Time Roles · Collaborations · Open Source
-```
+<br />
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>01 / AI Engineering</h3>
+<p>LLM integrations · Agent workflows · RAG<br />LangChain · LangGraph · MCP · Guardrails</p>
+</td>
+<td width="50%" valign="top">
+<h3>02 / Software Engineering</h3>
+<p>MERN stack · REST APIs · Authentication<br />Database design · Backend architecture</p>
+</td>
+</tr>
+</table>
 
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,postgres,mysql,redis,docker,linux,git,tailwind,redux,azure,postman,python,rabbitmq,java&perline=9" />
-</p>
-
-**Languages:** JavaScript · Python
-**Frontend:** React · Tailwind CSS · Redux
-**Backend:** Node.js · Express.js
-**Databases:** MongoDB · PostgreSQL · MySQL · Redis
-**Tools & Infra:** Docker · Git · Linux · Azure · Postman
-
----
-
-## What I'm Working On
-
-### 🔧 Full-Stack Development
-Building complete web applications — from RESTful API design and database schemas to responsive, user-friendly frontends. I think about systems holistically: performance, structure, and maintainability matter as much as features.
-
-### 📐 Backend & System Design
-Designing scalable backend architectures, optimizing APIs, implementing authentication flows, and structuring databases for real-world load. I apply system design principles hands-on in projects — not just theory.
-
-### 🤖 AI Integration
-Embedding AI meaningfully into full-stack applications:
-- LLM-powered features in web apps
-- AI-driven backend automation
-- Intelligent UX enhancements
-
-### 🧠 Data Structures & Algorithms
-Consistently practicing DSA to keep problem-solving sharp.
-
----
-
-## GitHub Activity
+### My toolkit
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=amitvermaio&theme=tokyonight&hide_border=true&border_radius=8" height="165"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitvermaio&theme=tokyonight" />
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,postgres,mysql,redis,docker,linux,git,tailwind,redux,azure,postman,python,rabbitmq,java&perline=9" alt="JavaScript, React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Redis, Docker, Linux, Git, Tailwind CSS, Redux, Azure, Postman, Python, RabbitMQ, Java" />
 </p>
 
 ---
 
-## Let's Connect
+**Beyond the stack** &nbsp; System design · DSA · Open source · Books
 
-Open to internships, full-time roles, and interesting collaborations. If you're building something cool — reach out.
+Happy to connect over AI engineering, software, or an interesting project. [Say hello →](mailto:amitvns159@gmail.com)
 
-<p align="center">
-  <a href="mailto:amitvns159@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/amitvermaio/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=80&section=footer" width="100%"/>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14b8a6,50:6366f1,100:0f172a&height=3" width="100%" alt="" />
