@@ -11,7 +11,7 @@
 AI systems &nbsp; / &nbsp; Backend engineering &nbsp; / &nbsp; Full-stack development
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-amitvermaio-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amitvermaio/)
-[![Email](https://img.shields.io/badge/Gmail-amitvns159%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:amitvns159@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-verma.amitvns1-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:verma.amitvns1@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-amitvermaio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/amitvermaio)
 
 </div>
